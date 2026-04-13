@@ -1,0 +1,8 @@
+{
+    "Usuarios": true,
+    "Organizaciones": true,
+    "Plantillas": true,
+    "Eventos": true,
+    "Reprogramaciones": true,
+    "Delegaciones": true
+}
